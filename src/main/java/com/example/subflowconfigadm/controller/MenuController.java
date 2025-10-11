@@ -19,8 +19,8 @@ public class MenuController {
         stageTeste.setScene(sceneTeste);
     }
 
-    public void configuracaoAdministrador(ActionEvent event) throws Exception{
-        FXMLLoader loaderAdm = new FXMLLoader(getClass().getResource("/com/example/subflowconfigadm/configuracaoadm-view.fxml"));
+    public void cadastroAdministrador(ActionEvent event) throws Exception{
+        FXMLLoader loaderAdm = new FXMLLoader(getClass().getResource("/com/example/subflowconfigadm/cadastroadm-view.fxml"));
         Scene sceneConfigAdm = new Scene(loaderAdm.load());
         Stage stageConfigAdm = (Stage) ((Node) event.getSource()).getScene().getWindow();
         stageConfigAdm.setScene(sceneConfigAdm);
