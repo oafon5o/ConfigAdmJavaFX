@@ -12,7 +12,7 @@ public class UsuarioAdm {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String chave;
+    private String secret;
 
     private String nome;
 
@@ -28,12 +28,12 @@ public class UsuarioAdm {
         this.id = id;
     }
 
-    public String getChave() {
-        return chave;
+    public String getSecret() {
+        return secret;
     }
 
-    public void setChave(String chave) {
-        this.chave = chave;
+    public void setSecret(String secret) {
+        this.secret = secret;
     }
 
     public String getNome() {

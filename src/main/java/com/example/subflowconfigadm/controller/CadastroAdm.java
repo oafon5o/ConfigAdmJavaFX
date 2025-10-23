@@ -17,7 +17,7 @@ import java.net.URL;
 public class CadastroAdm {
 
     @FXML
-    private TextArea txtChave;
+    private TextArea txtSecret;
 
     @FXML
     private TextArea txtNome;
@@ -38,12 +38,7 @@ public class CadastroAdm {
         stageTeste.setScene(sceneTeste);
     }
 
-
-
     public void enviarUsuarioAdmBanco(ActionEvent event) {
-
-
-
         try {
 
             var urlSubFlow = "http://localhost:8080/usuarios/adm";
@@ -56,7 +51,12 @@ public class CadastroAdm {
 
             //Criar um Json via texto, contatenar texto com os valores da minha variavel
 
-            String json = String.format(" {\"chave\": \"%s\" \"nome\": \"%s\" \"cpf\": \"%s\" \"email\": \"%s\" \"senha\": \"%s\"}", txtChave.getText(), txtNome.getText(), txtCpf.getText(), txtEmail.getText(), txtSenha.getText());
+            String json = String.format(" {\"secret\":\"%s\", \"nome\":\"%s\", \"cpf\":\"%s\", \"email\":\"%s\", \"senha\":\"%s\"}",
+                    txtSecret.getText(),
+                    txtNome.getText(),
+                    txtCpf.getText(),
+                    txtEmail.getText(),
+                    txtSenha.getText());
 
             //escrever no corpo da minha requisicao
 
